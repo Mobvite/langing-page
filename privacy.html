@@ -32,10 +32,9 @@
       </button>
     </div>
     <h1 data-i18n-es="Política de Privacidad y Tratamiento de Datos" data-i18n-en="Privacy and Data Processing Policy">Política de Privacidad y Tratamiento de Datos</h1>
-    <p><em data-i18n-es="Última actualización: 5 de octubre de 2026" data-i18n-en="Last updated: October 5, 2026">Última actualización: 5 de octubre de 2026</em></p>
+    <p><em data-i18n-es="Última actualización: 28 de noviembre de 2026" data-i18n-en="Last updated: November 28, 2026">Última actualización: 28 de noviembre de 2026</em></p>
 
     <!-- Texto genérico basado en la Ley N.º 29733, Ley de Protección de Datos Personales del Perú, y su Reglamento.
-         TODO: completar los placeholders "[Completar: ...]" / "[To complete: ...]" y hacer revisar el documento por un asesor legal antes de publicarlo.
          Cada sección tiene su texto en dos bloques, data-lang="es" y data-lang="en": al editar uno, actualizar también el otro. -->
 
     <div data-lang="es">
@@ -47,12 +46,12 @@
 
     <h2 data-i18n-es="1. Responsable del tratamiento" data-i18n-en="1. Data controller">1. Responsable del tratamiento</h2>
     <div data-lang="es">
-      <p>El titular del banco de datos personales y responsable de su tratamiento es [Completar: razón social de la empresa], con RUC [Completar: RUC de la empresa] y domicilio en [Completar: dirección física de la empresa].</p>
-      <p>Banco de datos inscrito en el Registro Nacional de Protección de Datos Personales con código [Completar: código de inscripción del banco de datos].</p>
+      <p>El titular del banco de datos personales y responsable de su tratamiento es Mobvite, startup en etapa académica de la Universidad Peruana de Ciencias Aplicadas (UPC), Lima, Perú. Mobvite aún no está constituida como persona jurídica; al constituirse, este documento se actualizará con su razón social, RUC y domicilio.</p>
+      <p>El banco de datos será inscrito en el Registro Nacional de Protección de Datos Personales antes del lanzamiento comercial de Vitalita.</p>
     </div>
     <div data-lang="en" hidden>
-      <p>The owner of the personal data bank and the party responsible for its processing is [To complete: company legal name], with RUC (tax ID) [To complete: company RUC] and registered address at [To complete: company physical address].</p>
-      <p>Data bank registered in Peru's National Registry for the Protection of Personal Data under code [To complete: data bank registration code].</p>
+      <p>The owner of the personal data bank and the party responsible for its processing is Mobvite, a startup at the academic stage at the Universidad Peruana de Ciencias Aplicadas (UPC), Lima, Peru. Mobvite is not yet incorporated as a legal entity; once it is, this document will be updated with its legal name, RUC (tax ID) and registered address.</p>
+      <p>The data bank will be registered in Peru's National Registry for the Protection of Personal Data before Vitalita's commercial launch.</p>
     </div>
 
     <h2 data-i18n-es="2. Datos que recopilamos" data-i18n-en="2. Data we collect">2. Datos que recopilamos</h2>
@@ -145,34 +144,52 @@
     <div data-lang="es">
       <ul>
         <li>Con las personas vinculadas al paciente dentro de la plataforma (su enfermera o cuidadora y sus familiares autorizados).</li>
-        <li>Con proveedores que nos prestan servicios tecnológicos como encargados de tratamiento, bajo obligaciones de confidencialidad: [Completar: proveedores de hosting, base de datos y pagos].</li>
+        <li>Con proveedores que nos prestan servicios tecnológicos como encargados de tratamiento, bajo obligaciones de confidencialidad: Render (alojamiento de la Web Application y de la API), TiDB Cloud sobre Amazon Web Services (base de datos), GitHub Pages (sitio web), Culqi (procesamiento de pagos; Vitalita no almacena los datos de la tarjeta) y Cloudinary (almacenamiento de fotos de evidencias).</li>
         <li>Con autoridades competentes, cuando la ley lo exija.</li>
       </ul>
-      <p><strong>Flujo transfronterizo:</strong> [Completar: país donde se alojan los servidores y proveedor que realiza el alojamiento].</p>
+      <p><strong>Flujo transfronterizo:</strong> los servidores de Render y la base de datos de TiDB Cloud se alojan en Estados Unidos (AWS, región us-west-2), y Cloudinary almacena las fotos de evidencias en servidores de Estados Unidos, por lo que los datos se transfieren a ese país conforme a la Ley N.º 29733 y su Reglamento. Culqi procesa los pagos en Perú. GitHub Pages publica el sitio informativo; como cualquier servidor web, puede registrar datos técnicos de la visita, como la dirección IP, según la política de privacidad de GitHub.</p>
     </div>
     <div data-lang="en" hidden>
       <ul>
         <li>With the people linked to the patient within the platform (their nurse or caregiver and their authorized family members).</li>
-        <li>With providers that supply us with technology services as data processors, under confidentiality obligations: [To complete: hosting, database and payment providers].</li>
+        <li>With providers that supply us with technology services as data processors, under confidentiality obligations: Render (hosting of the Web Application and the API), TiDB Cloud on Amazon Web Services (database), GitHub Pages (website), Culqi (payment processing; Vitalita does not store card data) and Cloudinary (storage of evidence photos).</li>
         <li>With competent authorities, when required by law.</li>
       </ul>
-      <p><strong>Cross-border transfer:</strong> [To complete: country where the servers are hosted and the hosting provider].</p>
+      <p><strong>Cross-border transfer:</strong> Render's servers and the TiDB Cloud database are hosted in the United States (AWS, us-west-2 region), and Cloudinary stores evidence photos on servers in the United States, so data is transferred to that country in accordance with Law No. 29733 and its Regulations. Culqi processes payments in Peru. GitHub Pages publishes the informational website; like any web server, it may log technical data about the visit, such as the IP address, in accordance with GitHub's privacy policy.</p>
     </div>
 
     <h2 data-i18n-es="7. Plazo de conservación" data-i18n-en="7. Retention period">7. Plazo de conservación</h2>
     <div data-lang="es">
-      <p>Conservamos los datos mientras la cuenta esté activa y durante el tiempo necesario para cumplir las finalidades descritas y las obligaciones legales aplicables. Después se eliminan o se anonimizan. [Completar: plazo de conservación tras el cierre de la cuenta.]</p>
+      <p>Conservamos los datos mientras la cuenta esté activa y durante el tiempo necesario para cumplir las finalidades descritas y las obligaciones legales aplicables. Después se eliminan o se anonimizan. Esto ocurre 30 días después del cierre de la cuenta, salvo que exista una obligación legal de conservarlos.</p>
     </div>
     <div data-lang="en" hidden>
-      <p>We keep data while the account is active and for as long as necessary to fulfil the purposes described and the applicable legal obligations. After that it is deleted or anonymized. [To complete: retention period after the account is closed.]</p>
+      <p>We keep data while the account is active and for as long as necessary to fulfil the purposes described and the applicable legal obligations. After that it is deleted or anonymized. This takes place 30 days after the account is closed, unless there is a legal obligation to keep the data.</p>
     </div>
 
     <h2 data-i18n-es="8. Seguridad" data-i18n-en="8. Security">8. Seguridad</h2>
     <div data-lang="es">
-      <p>Aplicamos medidas técnicas y organizativas para evitar la pérdida, alteración o acceso no autorizado a los datos, y limitamos el acceso a la información de cada paciente a las personas vinculadas a su cuidado. [Completar: medidas de seguridad implementadas en la Web Application.]</p>
+      <p>Aplicamos medidas técnicas y organizativas para evitar la pérdida, alteración o acceso no autorizado a los datos, y limitamos el acceso a la información de cada paciente a las personas vinculadas a su cuidado.</p>
+      <p>La Web Application implementa las siguientes medidas de seguridad:</p>
+      <ul>
+        <li>Conexión cifrada mediante HTTPS.</li>
+        <li>Contraseñas almacenadas con hash BCrypt.</li>
+        <li>Sesiones con tokens JWT de corta duración (15 minutos) y renovación.</li>
+        <li>Conexión cifrada (SSL) con la base de datos.</li>
+        <li>Acceso por roles: los familiares solo ven a los adultos mayores a los que fueron invitados, y su acceso puede revocarse.</li>
+        <li>Las claves de servicios externos se guardan solo en el servidor.</li>
+      </ul>
     </div>
     <div data-lang="en" hidden>
-      <p>We apply technical and organizational measures to prevent the loss or alteration of data and unauthorized access to it, and we limit access to each patient's information to the people linked to their care. [To complete: security measures implemented in the Web Application.]</p>
+      <p>We apply technical and organizational measures to prevent the loss or alteration of data and unauthorized access to it, and we limit access to each patient's information to the people linked to their care.</p>
+      <p>The Web Application implements the following security measures:</p>
+      <ul>
+        <li>Encrypted connection over HTTPS.</li>
+        <li>Passwords stored as BCrypt hashes.</li>
+        <li>Sessions with short-lived JWT tokens (15 minutes) and renewal.</li>
+        <li>Encrypted (SSL) connection to the database.</li>
+        <li>Role-based access: family members only see the older adults they were invited to, and their access can be revoked.</li>
+        <li>Keys for external services are stored only on the server.</li>
+      </ul>
     </div>
 
     <h2 data-i18n-es="9. Derechos del titular (derechos ARCO)" data-i18n-en="9. Data subject rights (ARCO rights)">9. Derechos del titular (derechos ARCO)</h2>
@@ -210,11 +227,9 @@
     <h2 data-i18n-es="11. Contacto" data-i18n-en="11. Contact">11. Contacto</h2>
     <div data-lang="es">
       <p>Para consultas sobre privacidad: <a href="mailto:soporte@vitalita.pe">soporte@vitalita.pe</a></p>
-      <p>[Completar: teléfono de contacto de la empresa]</p>
     </div>
     <div data-lang="en" hidden>
       <p>For privacy questions: <a href="mailto:soporte@vitalita.pe">soporte@vitalita.pe</a></p>
-      <p>[To complete: company contact phone number]</p>
     </div>
   </main>
 
